@@ -492,3 +492,30 @@
   триггеров. Baseline: 342 disputes, 11 senders.
   Следующее: Run 029 — field selection для нового поля
   (UDRP, domain disputes, new TLD).
+
+## docs/KLEROS-CONTEXT-v0.2.md
+
+- v0.2 — 2026-11-14 — обновлён после Run 028 (Field Closure).
+  Слой 1 (FACT) расширен: 342 disputes, 11 senders,
+  Lemon PDF + Generic PDF, 6/6 verified sources (Run 022),
+  temporal dynamics (Run 026).
+  Слой 2 (External) сокращён: остались Ast↔Milei,
+  Sociedades Automatizadas, Borja→Roxom.
+  Слой 3: H1 REFUTED, H2 SUPPORTED (FACT-level),
+  H3/H4 UNKNOWN, H5 NEW.
+  Слой 4: обновлён (остатки для revisit и для Run 029).
+  Слой 5: обновлён.
+  Слой 6 (новый): статус поля CLOSED / MONITORED,
+  revisit plan, baseline на 2026-11-14.
+  Заменяет v0.1.
+
+## meta/handoff-package.md
+
+- v0.1 — 2026-11-14 — создан.
+  Краткая инструкция для чистого чата (любой модели),
+  подхватывающего роль ведущего.
+  Порядок чтения, процедура старта (5 шагов),
+  формат работы, текущее состояние, антипаттерны,
+  ключевые уроки из 28 Runs.
+  Основание: подготовка к тесту GPT-6 на замену
+  ведущего + самодостаточность репозитория.

@@ -9,7 +9,7 @@
 
 ## CURRENT STATE
 
-    HEAD: d26c0e2 (main = origin/main)
+    HEAD: 29723e0 (main = origin/main)
     ACTIVE PHASE: field-selection
     STATUS: open
     LAST COMPLETED: Run 028 (Kleros field CLOSED, monitoring scheduled)
@@ -42,11 +42,11 @@
       - Кандидаты: UDRP, specific domain types, new TLD.
       - Kleros revisit: 2027-02 / 2027-05 (см.
         field/028-kleros-field-closure/REVISIT-PLAN.md).
-    LAST RESPONSE NUMBER: MS264 (обновлять по каждому ответу)
+    LAST RESPONSE NUMBER: MS279 (обновлять по каждому ответу)
 
 ## Repository
 
-- Envoy: d26c0e2 (main = origin/main)
+- Envoy: 29723e0 (main = origin/main)
 - LAB (external source, метод координации):
   3abc90b (main-working)
 
@@ -114,6 +114,7 @@
 - docs/FIELD-LOG-v0.2.md — правила ведения Run
 - docs/ROLES-v0.1.md — роли
 - docs/EXTERNALS-v0.2.md — конфигурация внешних
+- meta/handoff-package.md — краткая инструкция для чистого чата
 - meta/handoff-protocol.md — протокол передачи ведущего
 - meta/operator-preferences.md — правила работы с Оператором
 - meta/changelog.md — история версий
