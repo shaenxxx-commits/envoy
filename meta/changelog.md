@@ -535,3 +535,23 @@
 - Обновлён под сегодняшнюю дату и HEAD 67e3001.
   Добавлено примечание о неизбежном отставании на
   1 коммит (документ обновляется перед коммитом).
+
+## field/029-field-selection/
+
+- 2026-12-09 — Run 029 IN PROGRESS (session paused).
+  RUN.md, C1-UDRP.md, C2-DOMAIN.md, LESSONS.md,
+  CANDIDATE-NOTE.md.
+  Тест кандидата-ведущего (GPT-6) на field selection.
+  C1 UDRP: reconnaissance complete, Research Fit
+  высокий, Resource Fit предварительный 1/2.
+  C2 domain-vне-UDRP: reconnaissance partial,
+  класс полей, требует сужения.
+  C4 Platform appeals: не начат.
+  Синтез C1/C2: не сделан.
+  External review: pending.
+  LESSONS: 5 процедурных уроков (novelty≠volume,
+  class vs field, manual vs bulk access, negative
+  control, Lead test).
+  Основание: Run 028 (Kleros closure).
+  Открыто: сужение C2, синтез, external review,
+  решение Architect.
