@@ -1,6 +1,6 @@
 # HANDOFF CURRENT — ENVOY
 
-**Дата:** 2026-10-14
+**Дата:** 2026-12-09
 **Статус:** актуальный
 **Основание:** handoff-protocol LAB (адаптируется)
 
@@ -9,7 +9,9 @@
 
 ## CURRENT STATE
 
-    HEAD: 29723e0 (main = origin/main)
+    HEAD: 67e3001 (main = origin/main) — этот документ
+      обновлён ПЕРЕД коммитом, поэтому фактический HEAD
+      будет на 1 коммит впереди. См. handoff-package §Шаг 2.
     ACTIVE PHASE: field-selection
     STATUS: open
     LAST COMPLETED: Run 028 (Kleros field CLOSED, monitoring scheduled)
@@ -42,11 +44,11 @@
       - Кандидаты: UDRP, specific domain types, new TLD.
       - Kleros revisit: 2027-02 / 2027-05 (см.
         field/028-kleros-field-closure/REVISIT-PLAN.md).
-    LAST RESPONSE NUMBER: MS279 (обновлять по каждому ответу)
+    LAST RESPONSE NUMBER: MS288 (обновлять по каждому ответу)
 
 ## Repository
 
-- Envoy: 29723e0 (main = origin/main)
+- Envoy: 67e3001 (main = origin/main)
 - LAB (external source, метод координации):
   3abc90b (main-working)
 
