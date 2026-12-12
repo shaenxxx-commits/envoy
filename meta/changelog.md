@@ -575,3 +575,25 @@
   остановлена на C2 partial).
   Открыто: оценка C2 по 7 gate'ам (шаг B), синтез
   C1 vs C2 (шаг C), external review.
+
+## field/029-field-selection/C2-B1-UK.md
+
+- 2026-12-12 — .UK DRS assessment (сессия 2 GPT-6).
+  Gate scores: PUBLIC TRACE 2, CORPUS BOUNDARY 2,
+  SOURCE ACCESS 2, EXISTING SYNTHESIS 1,
+  UNRESOLVED STRUCTURAL QUESTION 1,
+  ABILITY TO TEST 1, PRACTICAL VALUE 1.
+  Research Fit: 9/12 (технически высокий,
+  исследовательски ограниченный).
+  Resource Fit: 1/2 (ниша не доказана).
+  Критическая находка: Steelwise (4 июля 2026)
+  опубликовал 7-частный анализ 5,525 решений .UK
+  за 2001-2026. Покрывает исходы, концентрацию,
+  динамику, структуру. Novelty .UK = низкая,
+  по той же причине, что у UDRP.
+  UNKNOWN: 7 пунктов (bulk, полнота, статистика
+  после перехода, срок жизни архива, единый
+  архив, воспроизводимость Steelwise, GDPR).
+  Основание: шаг B1 Run 029.
+  Открыто: B2 (.BR, .eu), синтез C1 vs C2,
+  external review.
