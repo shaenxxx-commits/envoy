@@ -17,6 +17,7 @@
     LAST COMPLETED: Run 028 (Kleros field CLOSED, monitoring scheduled)
     IN PROGRESS: Run 029 (field selection; C1 complete,
       C2 partial; synthesis pending)
+    CLOSED: Run 030 (domain grey zone map, 13 activities)
     WORKING HYPOTHESES:
       - On-chain sensor V2 рабочий из nova (Runs 005-020).
       - 300 disputes через DisputeResolver.
@@ -42,11 +43,12 @@
       - Phase 4 (filter assessment) не оформлена.
       - docs/ROLES-v0.1.md — STATUS: PROVISIONAL.
     PENDING DECISION:
-      - Run 029 continuation: сузить C2 до 2-3 систем,
-        синтез C1/C2, external review, решение Architect.
-      - Kleros revisit: 2027-02 / 2027-05 (см.
-        field/028-kleros-field-closure/REVISIT-PLAN.md).
-    LAST RESPONSE NUMBER: MS307 (обновлять по каждому ответу)
+      - Run 030: выбор направления после карты
+        (углубление / легальные услуги / посредники).
+      - Run 029: сужение C2 / синтез / external review
+        (отложено, подход пересмотрен).
+      - Kleros revisit: 2027-02 / 2027-05.
+    LAST RESPONSE NUMBER: MS343 (обновлять по каждому ответу)
 
 ## Repository
 
@@ -84,6 +86,7 @@
 - 027 — External search 0xe66f7f8a — CLOSED — RUN + SYNTHESIS + COMMANDS — UNKNOWN (negative result)
 - 028 — Kleros field closure — CLOSED — RUN + SYNTHESIS + REVISIT-PLAN — field closed, monitoring
 - 029 — Field selection — IN PROGRESS — RUN + C1 + C2 + LESSONS + CANDIDATE-NOTE — C1 complete, C2 partial
+- 030 — Domain grey zone — CLOSED — RUN + ACTIVITY-MAP + VERIFICATION — 13 activities, 6/6 verified
 
 ## Documentation
 
