@@ -23,6 +23,8 @@
     CLOSED: Run 034 (multi-run pilot — fragment synthesis confirmed,
       economic layer closed, Lead errors caught)
     CLOSED: Run 035 (domain field closure — economics not accessible)
+    CLOSED: Run 036 (sources for public-economics fields, 5 runs)
+    CLOSED: Run 037 (sellers of analytics — all fields occupied)
     WORKING HYPOTHESES:
       - On-chain sensor V2 рабочий из nova (Runs 005-020).
       - 300 disputes через DisputeResolver.
@@ -48,12 +50,11 @@
       - Phase 4 (filter assessment) не оформлена.
       - docs/ROLES-v0.1.md — STATUS: PROVISIONAL.
     PENDING DECISION:
-      - Run 029 (field selection): возврат с уроком
-        «искать поля с публичной экономикой».
-        Отложенные кандидаты: UDRP, .UK, .BR, .eu
-        (research Fit высокий, Resource Fit неясен).
+      - Run 037: что «поле занято» значит для ресурсной
+        линзы. Решение Architect.
+      - Run 029 (field selection): отложен.
       - Kleros revisit: 2027-02 / 2027-05.
-    LAST RESPONSE NUMBER: MS374 (обновлять по каждому ответу)
+    LAST RESPONSE NUMBER: MS398 (обновлять по каждому ответу)
 
 ## Repository
 
@@ -96,6 +97,8 @@
 - 032 — Intermediary nodes — CLOSED — RUN + NODES + VERIFICATION — 16 nodes, no single view
 - 034 — Multi-run pilot — CLOSED — RUN + SYNTHESIS + VERIFICATION — 2 domains, 3 envs, Lead errors caught
 - 035 — Domain field closure — CLOSED — RUN — economics not accessible
+- 036 — Sources for public-economics fields — CLOSED — 5 raw in chat — OCP, TED/CPV, CMS as core
+- 037 — Sellers of analytics — CLOSED — RUN + SYNTHESIS — all fields occupied
 
 ## Documentation
 
