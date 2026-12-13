@@ -20,6 +20,8 @@
     CLOSED: Run 030 (domain grey zone map, 13 activities)
     CLOSED: Run 031 (darknet adjacency — no separate domain field)
     CLOSED: Run 032 (intermediary nodes — no single node sees all flows)
+    CLOSED: Run 034 (multi-run pilot — fragment synthesis confirmed,
+      economic layer closed, Lead errors caught)
     WORKING HYPOTHESES:
       - On-chain sensor V2 рабочий из nova (Runs 005-020).
       - 300 disputes через DisputeResolver.
@@ -45,14 +47,14 @@
       - Phase 4 (filter assessment) не оформлена.
       - docs/ROLES-v0.1.md — STATUS: PROVISIONAL.
     PENDING DECISION:
-      - Run 032: выбор направления после карты узлов.
-        Гипотеза «единый узел» опровергнута. Данные
-        фрагментированы по 16 узлам. Возможность:
-        собрать фрагментированные данные (аналитика),
-        а не войти в узел.
+      - Run 034: выбор направления после мультипилота.
+        Синтез фрагментов подтверждён. Экономический
+        слой закрыт для публичных источников.
+        Варианты: масштабировать (5-10 доменов) или
+        признать разрыв и решить судьбу поля.
       - Run 029: отложен (подход пересмотрен).
       - Kleros revisit: 2027-02 / 2027-05.
-    LAST RESPONSE NUMBER: MS352 (обновлять по каждому ответу)
+    LAST RESPONSE NUMBER: MS366 (обновлять по каждому ответу)
 
 ## Repository
 
@@ -93,6 +95,7 @@
 - 030 — Domain grey zone — CLOSED — RUN + ACTIVITY-MAP + VERIFICATION — 13 activities, 6/6 verified
 - 031 — Darknet adjacency — CLOSED — RUN + SOURCES — no separate field, criminal segment
 - 032 — Intermediary nodes — CLOSED — RUN + NODES + VERIFICATION — 16 nodes, no single view
+- 034 — Multi-run pilot — CLOSED — RUN + SYNTHESIS + VERIFICATION — 2 domains, 3 envs, Lead errors caught
 
 ## Documentation
 
