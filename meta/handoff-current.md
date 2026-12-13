@@ -19,6 +19,7 @@
       C2 partial; synthesis pending)
     CLOSED: Run 030 (domain grey zone map, 13 activities)
     CLOSED: Run 031 (darknet adjacency — no separate domain field)
+    CLOSED: Run 032 (intermediary nodes — no single node sees all flows)
     WORKING HYPOTHESES:
       - On-chain sensor V2 рабочий из nova (Runs 005-020).
       - 300 disputes через DisputeResolver.
@@ -44,13 +45,14 @@
       - Phase 4 (filter assessment) не оформлена.
       - docs/ROLES-v0.1.md — STATUS: PROVISIONAL.
     PENDING DECISION:
-      - Run 032: карта посредников (регистраторы,
-        парковщики, брокеры, эскроу, провайдеры споров,
-        реестры) — кто касается всех потоков и видит
-        данные, которых нет в открытом доступе.
+      - Run 032: выбор направления после карты узлов.
+        Гипотеза «единый узел» опровергнута. Данные
+        фрагментированы по 16 узлам. Возможность:
+        собрать фрагментированные данные (аналитика),
+        а не войти в узел.
       - Run 029: отложен (подход пересмотрен).
       - Kleros revisit: 2027-02 / 2027-05.
-    LAST RESPONSE NUMBER: MS347 (обновлять по каждому ответу)
+    LAST RESPONSE NUMBER: MS352 (обновлять по каждому ответу)
 
 ## Repository
 
@@ -90,6 +92,7 @@
 - 029 — Field selection — IN PROGRESS — RUN + C1 + C2 + LESSONS + CANDIDATE-NOTE — C1 complete, C2 partial
 - 030 — Domain grey zone — CLOSED — RUN + ACTIVITY-MAP + VERIFICATION — 13 activities, 6/6 verified
 - 031 — Darknet adjacency — CLOSED — RUN + SOURCES — no separate field, criminal segment
+- 032 — Intermediary nodes — CLOSED — RUN + NODES + VERIFICATION — 16 nodes, no single view
 
 ## Documentation
 
