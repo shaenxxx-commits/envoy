@@ -740,3 +740,18 @@
   Основание: Run 036 (источники полей).
   Открыто: что «поле занято» значит для ресурсной
   линзы — решение Architect.
+
+## docs/FIELD-SELECTION-v0.2.md
+
+- v0.2 — 2026-12-14 — добавлен §3.1 Consequence
+  Assessment (pre-filter до core filter).
+  Основание: диспут 2026-12-14 (два LLM), выявивший
+  разрыв между доступностью данных и последствиями
+  их использования. ProZorro закрыт как среда,
+  где аналитика нарушений = расследование улик,
+  а не экономика. Заменяет v0.1.
+  Consequence Assessment — 4 вопроса:
+    harm to third parties, legal exposure,
+    disproportionality, investigation drift.
+  Если последствия непропорциональны — поле
+  отсеивается до Research Fit и Resource Fit.
