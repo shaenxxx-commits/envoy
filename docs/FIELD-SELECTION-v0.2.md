@@ -12,6 +12,12 @@ Status: PROVISIONAL.
   разрыв: доступность данных и монетизируемость
   оценивались отдельно от последствий их использования.
 - Изменена нумерация: core filter теперь §3.2.
+- **Rev 2026-12-14:** §3.1 вопрос 4 переформулирован
+  с "Investigation drift" на "Investigation workability".
+  Причина: исходная формулировка смешивала "дрейф в
+  расследование" (нейтрально) с "дрейф в расследование,
+  которое не даёт проверяемого результата" (проблема).
+  См. §3.1.1 Revision notice.
 - Остальное сохранено.
 
 Не изменилось:
@@ -77,10 +83,31 @@ Questions:
    consequences disproportionate to the expected
    benefit of the research?
 
-4. **Investigation drift.** Could the research drift
-   from economic analysis into investigation of
-   specific actors, corruption schemes, or personal
-   conduct?
+4. **Investigation workability.** If the research
+   drifts (or is intended to drift) from economic
+   analysis into investigation of specific actors,
+   corruption schemes, or personal conduct — is such
+   investigation **workable** in this environment?
+
+   Sub-questions:
+   - Can findings be verified against independent
+     sources?
+   - Can cause-effect chains be established, or does
+     the environment produce unresolvable mess?
+   - Does the operator have the expertise or capacity
+     for investigative work?
+   - Would the investigation produce a defensible
+     result, or only plausible suspicion?
+
+   Investigation as such is **not** a Consequence
+   problem. A field where investigation is a
+   legitimate niche (e.g., fraud analytics in EU
+   procurement) is not rejected by this filter.
+
+   The filter rejects fields where investigation
+   **cannot produce verifiable results**, or where
+   the consequences of investigative conclusions
+   exceed the operator's capacity to defend them.
 
 If any of these is present and cannot be mitigated
 by scoping, the field is excluded **before** Research
@@ -90,6 +117,32 @@ Consequence Assessment is not a moral filter.
 It is a practical filter: consequences that exceed
 the operator's capacity to handle them make the
 field unworkable, regardless of how interesting it is.
+
+### 3.1.1 Revision notice (2026-12-14)
+
+Question 4 in the original v0.2 text was titled
+"Investigation drift" and framed drift into
+investigation as a risk in itself.
+
+This was imprecise. It conflated two different
+things:
+
+- drift into investigation (neutral — investigation
+  can be a legitimate research and resource direction);
+- drift into investigation that **cannot produce
+  verifiable results** in a given environment
+  (operational problem).
+
+The correction was made after the ProZorro case:
+Ukrainian procurement was closed not because
+investigation is bad, but because corruption in
+that environment is total and investigation
+cannot establish traceable ends — "the ends
+don't meet" (Architect, 2026-12-14).
+
+The corrected question applies to all fields
+and is stricter: it asks whether investigation is
+*workable*, not whether it is *present*.
 
 ### 3.2 Core filter
 
