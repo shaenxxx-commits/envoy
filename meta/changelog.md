@@ -769,3 +769,26 @@
   Для EU/TED и US/USAspending расследование как ниша
   не отсекается фильтром.
   Добавлен §3.1.1 Revision notice.
+
+## field/038-consequence-assessment/
+
+- 2026-12-15 — Run 038 закрыт.
+  RUN.md, SYNTHESIS.md.
+  Consequence Assessment (FIELD-SELECTION v0.2 §3.1)
+  применён к четырём оставшимся кандидатам + Outlier.
+  Три независимых прохода: Lead (nova), Grok 4.5, GPT-6.
+  Результат: все четыре поля проходят pre-filter —
+  ни одно не отсеяно полностью. Все требуют скоупинга.
+  Patents — самый «чистый» (нет HIGH).
+  Government procurement — 2 vs 1 (Lead, GPT-6: drift HIGH;
+  Grok: drift LOW).
+  Bankruptcy — только corporate, individual excluded.
+  Customs — transaction FAIL, aggregates теряют привлекательность.
+  Outlier — FAIL как ресурс, только сравнительный объект.
+  Rev §3.1 (investigation workability) применён постфактум:
+  drift HIGH не отсеивает, если расследование рабочее.
+  Raw три прохода в чате (Architect decision: синтез только,
+  как в Run 037).
+  Основание: Run 037 + FIELD-SELECTION v0.2.
+  Открыто: выбор поля Architect или доп. assessment
+  investigation workability.

@@ -25,6 +25,7 @@
     CLOSED: Run 035 (domain field closure — economics not accessible)
     CLOSED: Run 036 (sources for public-economics fields, 5 runs)
     CLOSED: Run 037 (sellers of analytics — all fields occupied)
+    CLOSED: Run 038 (consequence assessment — all fields pass with scoping)
     WORKING HYPOTHESES:
       - On-chain sensor V2 рабочий из nova (Runs 005-020).
       - 300 disputes через DisputeResolver.
@@ -50,11 +51,11 @@
       - Phase 4 (filter assessment) не оформлена.
       - docs/ROLES-v0.1.md — STATUS: PROVISIONAL.
     PENDING DECISION:
-      - Run 037: что «поле занято» значит для ресурсной
-        линзы. Решение Architect.
-      - Run 029 (field selection): отложен.
+      - Run 038: выбор поля Architect (patents / gov
+        procurement / bankruptcy) ИЛИ доп. assessment
+        investigation workability (после rev §3.1).
       - Kleros revisit: 2027-02 / 2027-05.
-    LAST RESPONSE NUMBER: MS398 (обновлять по каждому ответу)
+    LAST RESPONSE NUMBER: MS428 (обновлять по каждому ответу)
 
 ## Repository
 
@@ -99,6 +100,7 @@
 - 035 — Domain field closure — CLOSED — RUN — economics not accessible
 - 036 — Sources for public-economics fields — CLOSED — 5 raw in chat — OCP, TED/CPV, CMS as core
 - 037 — Sellers of analytics — CLOSED — RUN + SYNTHESIS — all fields occupied
+- 038 — Consequence assessment — CLOSED — RUN + SYNTHESIS — all fields pass with scoping
 
 ## Documentation
 
