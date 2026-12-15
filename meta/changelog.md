@@ -792,3 +792,31 @@
   Основание: Run 037 + FIELD-SELECTION v0.2.
   Открыто: выбор поля Architect или доп. assessment
   investigation workability.
+
+## field/039-investigation-workability/
+
+- 2026-12-15 — Run 039 закрыт.
+  RUN.md, SYNTHESIS.md.
+  Investigation Workability (FIELD-SELECTION v0.2 §3.1 Q4,
+  после ревизии 2026-12-14).
+  Три прохода: Lead (nova), GPT-6, Grok 4.5.
+  Три поля: патенты, госзакупки (не Украина), банкротства.
+  Первое различение полей за 39 Runs:
+    госзакупки — Workability HIGH (2 из 3);
+    патенты — MEDIUM (2 из 3);
+    банкротства — MEDIUM (2 из 3).
+  Полное схождение: Verification HIGH (патенты,
+  госзакупки), Cause-effect MEDIUM (все три),
+  Defensibility MEDIUM (все три).
+  Расхождения: Expertise патентов (GPT-6 LOW,
+  Grok MEDIUM — Lead не оценил, принял MEDIUM);
+  Verification банкротств (Grok MEDIUM из-за
+  PACER, Lead+GPT-6 HIGH).
+  Госзакупки — единственное поле, проходящее оба
+  фильтра (Consequence Assessment + Workability)
+  с наивысшей Workability.
+  Что не отвечено: buyer/demand, ниша, цена.
+  Raw три прохода в чате (Architect decision).
+  Основание: Run 038 + ревизия §3.1.
+  Открыто: решение Architect — идти в госзакупки
+  или делать demand assessment.

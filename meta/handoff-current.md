@@ -26,6 +26,7 @@
     CLOSED: Run 036 (sources for public-economics fields, 5 runs)
     CLOSED: Run 037 (sellers of analytics — all fields occupied)
     CLOSED: Run 038 (consequence assessment — all fields pass with scoping)
+    CLOSED: Run 039 (investigation workability — procurement HIGH, others MEDIUM)
     WORKING HYPOTHESES:
       - On-chain sensor V2 рабочий из nova (Runs 005-020).
       - 300 disputes через DisputeResolver.
@@ -51,11 +52,12 @@
       - Phase 4 (filter assessment) не оформлена.
       - docs/ROLES-v0.1.md — STATUS: PROVISIONAL.
     PENDING DECISION:
-      - Run 038: выбор поля Architect (patents / gov
-        procurement / bankruptcy) ИЛИ доп. assessment
-        investigation workability (после rev §3.1).
+      - Run 039: решение Architect — идти в госзакупки
+        (единственное поле с Workability HIGH) ИЛИ
+        делать demand assessment (buyer/niche не
+        проверены ни одним фильтром).
       - Kleros revisit: 2027-02 / 2027-05.
-    LAST RESPONSE NUMBER: MS428 (обновлять по каждому ответу)
+    LAST RESPONSE NUMBER: MS435 (обновлять по каждому ответу)
 
 ## Repository
 
@@ -101,6 +103,7 @@
 - 036 — Sources for public-economics fields — CLOSED — 5 raw in chat — OCP, TED/CPV, CMS as core
 - 037 — Sellers of analytics — CLOSED — RUN + SYNTHESIS — all fields occupied
 - 038 — Consequence assessment — CLOSED — RUN + SYNTHESIS — all fields pass with scoping
+- 039 — Investigation workability — CLOSED — RUN + SYNTHESIS — procurement HIGH, first discrimination
 
 ## Documentation
 
