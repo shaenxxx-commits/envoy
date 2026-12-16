@@ -22,7 +22,7 @@
 
 ## CURRENT STATE
 
-    HEAD: 7fbe572 (main = origin/main) — этот документ
+    HEAD: 534ec70 (main = origin/main) — этот документ
       обновлён ПЕРЕД коммитом, поэтому фактический HEAD
       будет на 1 коммит впереди. См. handoff-package §Шаг 2.
     ACTIVE PHASE: field-selection
@@ -75,7 +75,7 @@
 
 ## Repository
 
-- Envoy: 7fbe572 (main = origin/main)
+- Envoy: 534ec70 (main = origin/main)
 - LAB (external source, метод координации):
   3abc90b (main-working)
 
@@ -132,7 +132,8 @@
   EXTERNAL-BOOTSTRAP-v0.3,
   EXTERNALS-v0.1 (superseded), EXTERNALS-v0.2 (superseded),
   EXTERNALS-v0.3,
-  FIELD-LOG-v0.1 (superseded), FIELD-LOG-v0.2,
+  FIELD-LOG-v0.1 (superseded), FIELD-LOG-v0.2 (superseded),
+  FIELD-LOG-v0.3,
   KLEROS-CONTEXT-v0.1 (superseded),
   KLEROS-CONTEXT-v0.2 (working context),
   KLEROS-FIGURES-v0.1 (figures registry)
@@ -156,7 +157,7 @@
 ## Где смотреть
 
 - docs/DDA-v0.1.md — метод
-- docs/FIELD-LOG-v0.2.md — правила ведения Run
+- docs/FIELD-LOG-v0.3.md — правила ведения Run
 - docs/ROLES-v0.3.md — роли
 - docs/EXTERNALS-v0.3.md — конфигурация внешних
 - docs/FIELD-SELECTION-v0.2.md — фильтр выбора поля

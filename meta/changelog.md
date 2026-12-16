@@ -875,3 +875,13 @@
   Заменяет v0.2.
   Основание: переход на clean chats (EXTERNALS-v0.3, 2026-12-13)
   и аудит документации (2026-12-16).
+## docs/FIELD-LOG-v0.3.md
+
+- v0.3 — 2026-12-16 — обновление под clean chats (EXTERNALS-v0.3)
+  и two-chat split Lead (ROLES-v0.3 §16): recovery §3.1 помечен
+  историческим (Runs 001–002 only); в Run Structure (§2) и
+  Git Rule (§7) разграничены Admin (content) и Archiver
+  (оформление, коммит, push); идентификация External в §6 —
+  Run + model + MS1; нумерация Lead — ADM-MS<N> / ARC-MS<N>.
+  Заменяет v0.2.
+  Основание: аудит документации и переход на two-chat режим (2026-12-16).
