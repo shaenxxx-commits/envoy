@@ -22,7 +22,7 @@
 
 ## CURRENT STATE
 
-    HEAD: bfeab16 (main = origin/main) — этот документ
+    HEAD: 7fbe572 (main = origin/main) — этот документ
       обновлён ПЕРЕД коммитом, поэтому фактический HEAD
       будет на 1 коммит впереди. См. handoff-package §Шаг 2.
     ACTIVE PHASE: field-selection
@@ -75,7 +75,7 @@
 
 ## Repository
 
-- Envoy: bfeab16 (main = origin/main)
+- Envoy: 7fbe572 (main = origin/main)
 - LAB (external source, метод координации):
   3abc90b (main-working)
 
@@ -129,6 +129,7 @@
   ROLES-v0.3, ROADMAP-v0.1 (superseded),
   EXTERNAL-BOOTSTRAP-v0.1 (superseded),
   EXTERNAL-BOOTSTRAP-v0.2 (superseded),
+  EXTERNAL-BOOTSTRAP-v0.3,
   EXTERNALS-v0.1 (superseded), EXTERNALS-v0.2 (superseded),
   EXTERNALS-v0.3,
   FIELD-LOG-v0.1 (superseded), FIELD-LOG-v0.2,

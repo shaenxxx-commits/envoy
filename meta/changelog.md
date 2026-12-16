@@ -866,3 +866,12 @@
 - Проверка истории git (`git log --all` + `--diff-filter=D`): `field/021*`
   и `field/036*` никогда не коммитились и не удалялись; зафиксированы как
   `UNKNOWN (not in repo)` (для 036 — 5 raw in chat).
+## docs/EXTERNAL-BOOTSTRAP-v0.3.md
+
+- v0.3 — 2026-12-16 — clean-chat bootstrap: persistent-модель и
+  отдельный bootstrap-ack отменены; промпт самодостаточен;
+  каждый clean chat начинается с MS1 (один ответ на Run);
+  состав External: GPT-6, Grok 4.5, Namazu (Sakana AI).
+  Заменяет v0.2.
+  Основание: переход на clean chats (EXTERNALS-v0.3, 2026-12-13)
+  и аудит документации (2026-12-16).
