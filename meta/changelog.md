@@ -820,3 +820,25 @@
   Основание: Run 038 + ревизия §3.1.
   Открыто: решение Architect — идти в госзакупки
   или делать demand assessment.
+
+## Two-chat split (2026-12-15)
+
+- docs/ROLES-v0.3.md — добавлен §16: operational split
+  of Lead (Admin + Archiver). Admin — операционная
+  работа, Archiver — документация. Нумерация:
+  ADM-MS<N>, ARC-MS<N>. Заменяет ROLES-v0.2.
+- meta/ARCHIVER-ROLE.md — v0.1, инструкция для
+  чата-архиватора (aistudio.google.com, Gemini).
+  Порядок чтения, процедура старта, что делает /
+  чего не делает, формат ответа.
+- meta/handoff-package.md — помечен как пакет Admin,
+  добавлена отсылка Archiver к ARCHIVER-ROLE.md.
+- meta/handoff-protocol.md — добавлен §16: two-chat
+  mode (PROVISIONAL).
+- meta/handoff-current.md — добавлен ROLE STATE
+  (Admin / Archiver / pre-split chat closed / cross-ref).
+  Дата 2026-12-09 -> 2026-12-15.
+  Основание: решение Architect (2026-12-15) — разделить
+  Lead на два чата, этот чат закрывается по лимиту окна.
+  Оба чата новые: Admin (операционный), Archiver
+  (документация, Gemini).

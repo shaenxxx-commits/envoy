@@ -424,5 +424,27 @@ EXTERNAL-BOOTSTRAP, field/ более старые) —
 Правки версии — новая версия на основе реального
 сбоя, не априорных соображений.
 
-VERSION: v0.1
+## 16. Two-chat mode (2026-12-15)
+
+STATUS: PROVISIONAL
+
+Since 2026-12-15 the Lead role is split across two
+working chats: Admin (operational) and Archiver
+(documentation). See docs/ROLES-v0.3.md §16.
+
+Consequences for this protocol:
+
+- The protocol applies to both chats, with role-specific
+  reading lists: handoff-package.md for Admin,
+  ARCHIVER-ROLE.md for Archiver.
+- Each chat has its own local MS counter (ADM-MS<N>,
+  ARC-MS<N>). Cross-reference uses these prefixes.
+- Communication between Admin and Archiver goes
+  through the Operator. No direct chat-to-chat link.
+- handoff-current.md is shared: both chats read it,
+  Archiver updates it.
+- The protocol otherwise remains as written; role
+  boundaries in ROLES-v0.3 §12 still apply.
+
+VERSION: v0.1 (with 2026-12-15 note)
 STATUS: PROVISIONAL

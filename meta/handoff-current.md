@@ -1,11 +1,24 @@
 # HANDOFF CURRENT — ENVOY
 
-**Дата:** 2026-12-09
+**Дата:** 2026-12-15
 **Статус:** актуальный
 **Основание:** handoff-protocol LAB (адаптируется)
 
 Снимок текущего состояния Envoy. Передаётся новому
 ведущему при смене чата.
+
+## ROLE STATE (since 2026-12-15)
+
+    LEAD: split into two chats
+      Admin    — operational (R&D, commands, external prompts,
+                 content: RUN.md, SYNTHESIS.md, interpretation)
+      Archiver — documentation (repo, changelog, handoff-current,
+                 raw archive, structure checks)
+    Admin chat:    NEW, starts ADM-MS1
+    Archiver chat: NEW, starts ARC-MS1 (aistudio.google.com)
+    Pre-split Lead chat: closed at window limit
+    Cross-reference: ADM-MS<N> / ARC-MS<N>
+    See docs/ROLES-v0.3.md §16, meta/ARCHIVER-ROLE.md
 
 ## CURRENT STATE
 
