@@ -22,14 +22,17 @@
 
 ## CURRENT STATE
 
-    HEAD: cbdb368 (main = origin/main) — этот документ
+    HEAD: 329b133 (main = origin/main) — этот документ
       обновлён ПЕРЕД коммитом, поэтому фактический HEAD
       будет на 1 коммит впереди. См. handoff-package §Шаг 2.
     ACTIVE PHASE: field-selection
-    STATUS: open (Run 029 IN PROGRESS)
+    STATUS: open (Run 029 & Run 040 IN PROGRESS)
     LAST COMPLETED: Run 039 (investigation workability); last closed field cycle: Run 028 (Kleros CLOSED, monitoring scheduled)
     IN PROGRESS: Run 029 (field selection; C1 complete,
       C2 partial; synthesis pending)
+    IN PROGRESS: Run 040 (UK FTS prospective T0->T1; T0 locked
+      2026-12-16, 3 external audits archived in
+      field/040-uk-procurement-t0/, T1 scheduled 2027-01-30)
     CLOSED: Run 030 (domain grey zone map, 13 activities)
     CLOSED: Run 031 (darknet adjacency — no separate domain field)
     CLOSED: Run 032 (intermediary nodes — no single node sees all flows)
@@ -75,7 +78,7 @@
 
 ## Repository
 
-- Envoy: cbdb368 (main = origin/main)
+- Envoy: 329b133 (main = origin/main)
 - LAB (external source, метод координации):
   3abc90b (main-working)
 
@@ -120,6 +123,7 @@
 - 037 — Sellers of analytics — CLOSED — RUN + SYNTHESIS — all fields occupied
 - 038 — Consequence assessment — CLOSED — RUN + SYNTHESIS — all fields pass with scoping
 - 039 — Investigation workability — CLOSED — RUN + SYNTHESIS — procurement HIGH, first discrimination
+- 040 — UK FTS prospective T0->T1 — OPEN (T0 locked 2026-12-16) — RUN + SYNTHESIS + t0-snapshot.json + 3 External (Grok 4.5, Namazu, GPT-6) — T1 scheduled 2027-01-30
 
 ## Documentation
 

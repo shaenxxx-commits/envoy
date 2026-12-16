@@ -899,3 +899,15 @@
 - Обновлены ссылки `FIELD-LOG-v0.2.md` -> `FIELD-LOG-v0.3.md` в `README.md`
   (+ `ROADMAP-v0.2.md`), `meta/ARCHIVER-ROLE.md`, `meta/handoff-package.md`,
   `meta/handoff-protocol.md`.
+## field/040-uk-procurement-t0/
+
+- 2026-12-16 — Run 040 фаза T0 зафиксирована (OPEN, T1 = 2027-01-30).
+  RUN.md, SYNTHESIS.md, t0-snapshot.json,
+  external-grok-4.5-ms1.md, external-namazu-ms1.md,
+  external-gpt-6-ms1.md.
+  Снимок T0 на 2026-12-16T05:42:07Z (UK Find a Tender Service,
+  CPV 85*, когорта N=28 уникальных OCID, калибровка лагов n=99),
+  пререгистрированы гипотезы H1–H4 и уточнения H1a/H1b, H2-R,
+  H3-R, H4-R1/H4-R2, таксономии G0–G15 и E1–E12, заархивированы
+  3 независимых аудита External (Grok 4.5, Namazu, GPT-6).
+  Контрольная точка T1: 2027-01-30.
