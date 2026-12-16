@@ -20,10 +20,11 @@
 2. `meta/operator-preferences.md` — как работать
    с Архитектором.
 3. `docs/DDA-v0.1.md` — метод (first field, then model).
-4. `docs/ROLES-v0.2.md` — роли.
+4. `docs/ROLES-v0.3.md` — роли (включая §16 Admin/Archiver split).
 5. `docs/FIELD-LOG-v0.2.md` — правила ведения Run.
-6. `meta/handoff-current.md` — снимок состояния.
-7. `meta/changelog.md` — история версий (можно
+6. `docs/EXTERNALS-v0.3.md` — конфигурация внешних (clean chats, GPT-6/Grok/Namazu).
+7. `meta/handoff-current.md` — снимок состояния.
+8. `meta/changelog.md` — история версий (можно
    читать выборочно, начиная с последних записей).
 
 Опционально (по задаче):
@@ -32,7 +33,7 @@
   revisit).
 - `docs/KLEROS-FIGURES-v0.1.md` — фигуранты
   (если задача связана с людьми/организациями).
-- `docs/FIELD-SELECTION-v0.1.md` — фильтр выбора
+- `docs/FIELD-SELECTION-v0.2.md` — фильтр выбора
   поля (для Run 029 и далее).
 - `field/028-kleros-field-closure/REVISIT-PLAN.md` —
   план revisit Kleros.
@@ -112,7 +113,8 @@
 
 ## Формат работы
 
-- Каждый ответ — с MS<number> на первой строке.
+- Каждый ответ — с ADM-MS<N> на первой строке (при cross-ref с Archiver: ADM-MS<N> / ARC-MS<N>).
+- Контент для записи в репозиторий (RUN.md, SYNTHESIS.md, raw) передаётся Archiver через Оператора с указанием целевого пути (docs/ROLES-v0.3.md §16).
 - Один шаг за раз. Одна команда → вывод → следующая.
 - Команды — copy-paste одним блоком.
 - Пометки: [ФАКТ] / [ГИПОТЕЗА] / [НЕИЗВЕСТНО] /
@@ -123,17 +125,9 @@
 
 ---
 
-## Текущее состояние на момент создания пакета
+## Текущее состояние
 
-- HEAD: 29723e0 (main = origin/main).
-- Дата: 2026-11-14.
-- Runs 001–028 закрыты.
-- Kleros: CLOSED as active search, MONITORED (revisit 2027-02).
-- Следующий шаг: Run 029 — field selection для нового поля.
-- Кандидаты (из Run 001): UDRP, specific domain types,
-  new TLD disputes.
-- Уроки Kleros применены: см. Run 028 SYNTHESIS +
-  KLEROS-CONTEXT-v0.2 Слой 6.
+Актуальное состояние проекта всегда см. в `meta/handoff-current.md`.
 
 ---
 
