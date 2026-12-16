@@ -22,7 +22,7 @@
 
 ## CURRENT STATE
 
-    HEAD: 67e3001 (main = origin/main) — этот документ
+    HEAD: 7de0ba9 (main = origin/main) — этот документ
       обновлён ПЕРЕД коммитом, поэтому фактический HEAD
       будет на 1 коммит впереди. См. handoff-package §Шаг 2.
     ACTIVE PHASE: field-selection
@@ -70,7 +70,7 @@
         делать demand assessment (buyer/niche не
         проверены ни одним фильтром).
       - Kleros revisit: 2027-02 / 2027-05.
-    LAST RESPONSE NUMBER: MS435 (обновлять по каждому ответу)
+    LAST RESPONSE NUMBER: MS453 (pre-split Lead chat closed)
 
 ## Repository
 
