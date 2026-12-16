@@ -74,7 +74,7 @@
 
 ## Repository
 
-- Envoy: 67e3001 (main = origin/main)
+- Envoy: e9662cb (main = origin/main)
 - LAB (external source, метод координации):
   3abc90b (main-working)
 
@@ -103,6 +103,7 @@
 - 021 — External review of direction — CLOSED — RUN + SYNTHESIS + REQUEST + RAW (3 responses)
 - 022 — Verify external claims — CLOSED — RUN + SYNTHESIS + SOURCES + lemon-policy.pdf — 6/6 verified, Lemon confirmed
 - 023 — Second policy URI — CLOSED — RUN + SYNTHESIS + general-consumer-policy.pdf — generic consumer policy, not Lemon
+- 024 — not a closed Run (discussion only)
 - 025 — Operator × template mapping — CLOSED — RUN + SYNTHESIS + raw — 342 disputes, 11 senders, 51% retail
 - 026 — Temporal dynamics — CLOSED — RUN + SYNTHESIS + COMMANDS — burst-driven, single-operator campaign
 - 027 — External search 0xe66f7f8a — CLOSED — RUN + SYNTHESIS + COMMANDS — UNKNOWN (negative result)
@@ -111,6 +112,7 @@
 - 030 — Domain grey zone — CLOSED — RUN + ACTIVITY-MAP + VERIFICATION — 13 activities, 6/6 verified
 - 031 — Darknet adjacency — CLOSED — RUN + SOURCES — no separate field, criminal segment
 - 032 — Intermediary nodes — CLOSED — RUN + NODES + VERIFICATION — 16 nodes, no single view
+- 033 — single domain pilot, not archived (Architect decision)
 - 034 — Multi-run pilot — CLOSED — RUN + SYNTHESIS + VERIFICATION — 2 domains, 3 envs, Lead errors caught
 - 035 — Domain field closure — CLOSED — RUN — economics not accessible
 - 036 — Sources for public-economics fields — CLOSED — 5 raw in chat — OCP, TED/CPV, CMS as core
@@ -120,16 +122,18 @@
 
 ## Documentation
 
-- docs/: DDA-v0.1, FIELD-SELECTION-v0.1,
-  ROLES-v0.1 (superseded), ROLES-v0.2,
-  ROADMAP-v0.1,
+- docs/: DDA-v0.1, FIELD-SELECTION-v0.1 (superseded),
+  FIELD-SELECTION-v0.2,
+  ROLES-v0.1 (superseded), ROLES-v0.2 (superseded),
+  ROLES-v0.3, ROADMAP-v0.1,
   EXTERNAL-BOOTSTRAP-v0.1, EXTERNAL-BOOTSTRAP-v0.2,
   EXTERNALS-v0.1 (superseded), EXTERNALS-v0.2,
   FIELD-LOG-v0.1 (superseded), FIELD-LOG-v0.2,
   KLEROS-CONTEXT-v0.1 (working context),
   KLEROS-FIGURES-v0.1 (figures registry)
-- meta/: handoff-current.md, operator-preferences.md,
-  handoff-protocol.md, changelog.md
+- meta/: handoff-current.md, handoff-package.md,
+  operator-preferences.md, handoff-protocol.md,
+  changelog.md, ARCHIVER-ROLE.md
 
 ## Роли
 
@@ -150,7 +154,7 @@
 
 - docs/DDA-v0.1.md — метод
 - docs/FIELD-LOG-v0.2.md — правила ведения Run
-- docs/ROLES-v0.1.md — роли
+- docs/ROLES-v0.3.md — роли
 - docs/EXTERNALS-v0.2.md — конфигурация внешних
 - meta/handoff-package.md — краткая инструкция для чистого чата
 - meta/handoff-protocol.md — протокол передачи ведущего
