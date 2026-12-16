@@ -7,7 +7,7 @@
 Обязательно:
 - meta/handoff-current.md
 - docs/ROLES-v0.3.md §16
-- docs/FIELD-LOG-v0.2.md
+- docs/FIELD-LOG-v0.3.md
 
 По задаче: meta/changelog.md, meta/handoff-protocol.md, meta/operator-preferences.md.
 

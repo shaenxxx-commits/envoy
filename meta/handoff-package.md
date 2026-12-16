@@ -21,7 +21,7 @@
    с Архитектором.
 3. `docs/DDA-v0.1.md` — метод (first field, then model).
 4. `docs/ROLES-v0.3.md` — роли (включая §16 Admin/Archiver split).
-5. `docs/FIELD-LOG-v0.2.md` — правила ведения Run.
+5. `docs/FIELD-LOG-v0.3.md` — правила ведения Run.
 6. `docs/EXTERNALS-v0.3.md` — конфигурация внешних (clean chats, GPT-6/Grok/Namazu).
 7. `meta/handoff-current.md` — снимок состояния.
 8. `meta/changelog.md` — история версий (можно

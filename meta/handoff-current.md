@@ -22,7 +22,7 @@
 
 ## CURRENT STATE
 
-    HEAD: 534ec70 (main = origin/main) — этот документ
+    HEAD: cbdb368 (main = origin/main) — этот документ
       обновлён ПЕРЕД коммитом, поэтому фактический HEAD
       будет на 1 коммит впереди. См. handoff-package §Шаг 2.
     ACTIVE PHASE: field-selection
@@ -75,7 +75,7 @@
 
 ## Repository
 
-- Envoy: 534ec70 (main = origin/main)
+- Envoy: cbdb368 (main = origin/main)
 - LAB (external source, метод координации):
   3abc90b (main-working)
 
@@ -126,7 +126,7 @@
 - docs/: DDA-v0.1, FIELD-SELECTION-v0.1 (superseded),
   FIELD-SELECTION-v0.2,
   ROLES-v0.1 (superseded), ROLES-v0.2 (superseded),
-  ROLES-v0.3, ROADMAP-v0.1 (superseded),
+  ROLES-v0.3, ROADMAP-v0.1 (superseded), ROADMAP-v0.2,
   EXTERNAL-BOOTSTRAP-v0.1 (superseded),
   EXTERNAL-BOOTSTRAP-v0.2 (superseded),
   EXTERNAL-BOOTSTRAP-v0.3,
@@ -158,6 +158,7 @@
 
 - docs/DDA-v0.1.md — метод
 - docs/FIELD-LOG-v0.3.md — правила ведения Run
+- docs/ROADMAP-v0.2.md — рабочий roadmap
 - docs/ROLES-v0.3.md — роли
 - docs/EXTERNALS-v0.3.md — конфигурация внешних
 - docs/FIELD-SELECTION-v0.2.md — фильтр выбора поля

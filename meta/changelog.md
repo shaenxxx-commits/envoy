@@ -885,3 +885,17 @@
   Run + model + MS1; нумерация Lead — ADM-MS<N> / ARC-MS<N>.
   Заменяет v0.2.
   Основание: аудит документации и переход на two-chat режим (2026-12-16).
+## docs/ROADMAP-v0.2.md
+
+- v0.2 — 2026-12-16 — рабочий roadmap по фактическому состоянию на
+  2026-12-16 (Runs 001–039; Kleros и доменный рынок CLOSED; активная
+  фаза field selection; ведущий кандидат — госзакупки). Заменяет v0.1.
+  Основание: аудит документации и обновление под текущее состояние.
+
+## minor corrections (2026-12-16, post v0.3 docs)
+
+- `docs/EXTERNALS-v0.3.md` §8.1: добавлено `Provider: <provider>` в формат
+  шапки ответа (согласовано с `EXTERNAL-BOOTSTRAP-v0.3.md` §4).
+- Обновлены ссылки `FIELD-LOG-v0.2.md` -> `FIELD-LOG-v0.3.md` в `README.md`
+  (+ `ROADMAP-v0.2.md`), `meta/ARCHIVER-ROLE.md`, `meta/handoff-package.md`,
+  `meta/handoff-protocol.md`.

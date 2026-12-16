@@ -108,8 +108,9 @@ Every External response begins with:
 MS<number>
 [EXTERNAL]
 Model: <model name>
+Provider: <provider>
 
-Only the model identity is required.
+Only the model and provider identities are required.
 
 ### 8.2 Lead numbering
 

@@ -210,7 +210,7 @@ CURRENT STATE (§6). Отдельное дублирование
 - docs/DDA-v0.1.md
 - docs/ROLES-v0.3.md
 - docs/EXTERNALS-v0.3.md
-- docs/FIELD-LOG-v0.2.md
+- docs/FIELD-LOG-v0.3.md
 - docs/FIELD-SELECTION-v0.2.md
 - meta/handoff-protocol.md (этот файл)
 - meta/operator-preferences.md

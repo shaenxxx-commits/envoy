@@ -27,6 +27,7 @@ Current working documents:
 - docs/FIELD-SELECTION-v0.2.md
 - docs/ROLES-v0.3.md
 - docs/EXTERNALS-v0.3.md
-- docs/FIELD-LOG-v0.2.md
+- docs/FIELD-LOG-v0.3.md
+- docs/ROADMAP-v0.2.md
 
 Roles are CONFIRMED (except §16 operational split, PROVISIONAL). External configuration remains provisional.
