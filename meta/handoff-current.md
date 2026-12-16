@@ -1,6 +1,6 @@
 # HANDOFF CURRENT — ENVOY
 
-**Дата:** 2026-12-15
+**Дата:** 2026-12-16
 **Статус:** актуальный
 **Основание:** handoff-protocol LAB (адаптируется)
 
@@ -14,20 +14,20 @@
                  content: RUN.md, SYNTHESIS.md, interpretation)
       Archiver — documentation (repo, changelog, handoff-current,
                  raw archive, structure checks)
-    Admin chat:    NEW, starts ADM-MS1
-    Archiver chat: NEW, starts ARC-MS1 (aistudio.google.com)
+    Admin chat:    active (ADM-MS<N>)
+    Archiver chat: active (ARC-MS<N>, aistudio.google.com)
     Pre-split Lead chat: closed at window limit
     Cross-reference: ADM-MS<N> / ARC-MS<N>
     See docs/ROLES-v0.3.md §16, meta/ARCHIVER-ROLE.md
 
 ## CURRENT STATE
 
-    HEAD: 7de0ba9 (main = origin/main) — этот документ
+    HEAD: bfeab16 (main = origin/main) — этот документ
       обновлён ПЕРЕД коммитом, поэтому фактический HEAD
       будет на 1 коммит впереди. См. handoff-package §Шаг 2.
     ACTIVE PHASE: field-selection
     STATUS: open (Run 029 IN PROGRESS)
-    LAST COMPLETED: Run 028 (Kleros field CLOSED, monitoring scheduled)
+    LAST COMPLETED: Run 039 (investigation workability); last closed field cycle: Run 028 (Kleros CLOSED, monitoring scheduled)
     IN PROGRESS: Run 029 (field selection; C1 complete,
       C2 partial; synthesis pending)
     CLOSED: Run 030 (domain grey zone map, 13 activities)
@@ -63,7 +63,8 @@
       - Расхождение MS-нумерации Grok: baseline MS5
         в чате vs grok-MS4.md в репо. Причина UNKNOWN.
       - Phase 4 (filter assessment) не оформлена.
-      - docs/ROLES-v0.1.md — STATUS: PROVISIONAL.
+      - docs/ROLES-v0.3.md §16 — STATUS: PROVISIONAL.
+      - field/021* и field/036* не коммитились в git history (UNKNOWN: 021 не в репо; 036 — 5 raw in chat).
     PENDING DECISION:
       - Run 039: решение Architect — идти в госзакупки
         (единственное поле с Workability HIGH) ИЛИ
@@ -74,7 +75,7 @@
 
 ## Repository
 
-- Envoy: e9662cb (main = origin/main)
+- Envoy: bfeab16 (main = origin/main)
 - LAB (external source, метод координации):
   3abc90b (main-working)
 
@@ -100,7 +101,7 @@
 - 018 — Consumer wave hypothesis — CLOSED — RUN + SYNTHESIS + raw — H1 supported (revision notice)
 - 019 — External review of H1 — CLOSED — RUN + SYNTHESIS + REQUEST + RAW (3 responses) — H1 downgraded to weak
 - 020 — Operator extraction — CLOSED — RUN + SYNTHESIS + raw — strong H1 refuted, two programs
-- 021 — External review of direction — CLOSED — RUN + SYNTHESIS + REQUEST + RAW (3 responses)
+- 021 — External review of direction — CLOSED — UNKNOWN (not in repo / never committed)
 - 022 — Verify external claims — CLOSED — RUN + SYNTHESIS + SOURCES + lemon-policy.pdf — 6/6 verified, Lemon confirmed
 - 023 — Second policy URI — CLOSED — RUN + SYNTHESIS + general-consumer-policy.pdf — generic consumer policy, not Lemon
 - 024 — not a closed Run (discussion only)
@@ -115,7 +116,7 @@
 - 033 — single domain pilot, not archived (Architect decision)
 - 034 — Multi-run pilot — CLOSED — RUN + SYNTHESIS + VERIFICATION — 2 domains, 3 envs, Lead errors caught
 - 035 — Domain field closure — CLOSED — RUN — economics not accessible
-- 036 — Sources for public-economics fields — CLOSED — 5 raw in chat — OCP, TED/CPV, CMS as core
+- 036 — Sources for public-economics fields — CLOSED — 5 raw in chat (no folder in repo / not committed) — OCP, TED/CPV, CMS as core
 - 037 — Sellers of analytics — CLOSED — RUN + SYNTHESIS — all fields occupied
 - 038 — Consequence assessment — CLOSED — RUN + SYNTHESIS — all fields pass with scoping
 - 039 — Investigation workability — CLOSED — RUN + SYNTHESIS — procurement HIGH, first discrimination
@@ -125,11 +126,14 @@
 - docs/: DDA-v0.1, FIELD-SELECTION-v0.1 (superseded),
   FIELD-SELECTION-v0.2,
   ROLES-v0.1 (superseded), ROLES-v0.2 (superseded),
-  ROLES-v0.3, ROADMAP-v0.1,
-  EXTERNAL-BOOTSTRAP-v0.1, EXTERNAL-BOOTSTRAP-v0.2,
-  EXTERNALS-v0.1 (superseded), EXTERNALS-v0.2,
+  ROLES-v0.3, ROADMAP-v0.1 (superseded),
+  EXTERNAL-BOOTSTRAP-v0.1 (superseded),
+  EXTERNAL-BOOTSTRAP-v0.2 (superseded),
+  EXTERNALS-v0.1 (superseded), EXTERNALS-v0.2 (superseded),
+  EXTERNALS-v0.3,
   FIELD-LOG-v0.1 (superseded), FIELD-LOG-v0.2,
-  KLEROS-CONTEXT-v0.1 (working context),
+  KLEROS-CONTEXT-v0.1 (superseded),
+  KLEROS-CONTEXT-v0.2 (working context),
   KLEROS-FIGURES-v0.1 (figures registry)
 - meta/: handoff-current.md, handoff-package.md,
   operator-preferences.md, handoff-protocol.md,
@@ -138,15 +142,13 @@
 ## Роли
 
 - Architect: shaen (Оператор)
-- Lead: текущий ведущий
-- External: Kimi K2 Thinking, Grok 4.5, Namazu (= Sakana AI)
+- Lead: Admin (операционный) + Archiver (документация) — docs/ROLES-v0.3.md §16
+- External: GPT-6, Grok 4.5, Namazu (= Sakana AI)
 
 ## Что не сделано
 
 - Новое поле не выбрано (Run 029).
 - 0xe66f7f8a не идентифицирован (Kleros, UNKNOWN).
-- KLEROS-CONTEXT-v0.1 не обновлён до v0.2
-  (отложено до revisit).
 - field/003 — расхождение MS-нумерации Grok
   зафиксировано, но причина UNKNOWN.
 
@@ -155,7 +157,9 @@
 - docs/DDA-v0.1.md — метод
 - docs/FIELD-LOG-v0.2.md — правила ведения Run
 - docs/ROLES-v0.3.md — роли
-- docs/EXTERNALS-v0.2.md — конфигурация внешних
+- docs/EXTERNALS-v0.3.md — конфигурация внешних
+- docs/FIELD-SELECTION-v0.2.md — фильтр выбора поля
+- meta/ARCHIVER-ROLE.md — роль и процедура Archiver
 - meta/handoff-package.md — краткая инструкция для чистого чата
 - meta/handoff-protocol.md — протокол передачи ведущего
 - meta/operator-preferences.md — правила работы с Оператором

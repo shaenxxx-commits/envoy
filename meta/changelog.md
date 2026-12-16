@@ -693,7 +693,7 @@
   Экономический слой закрыт структурно:
   WHOIS redacted, вторичные сделки приватны,
   условия эскроу конфиденциальны.
-  Разрыв методологический, не методологический —
+  Разрыв структурный, не методологический —
   данных нет в публичных источниках.
   Сохранено: знание (030-034), метод мультипрогонной
   верификации (Lead-ошибки ловятся кросс-средой),
@@ -842,3 +842,27 @@
   Lead на два чата, этот чат закрывается по лимиту окна.
   Оба чата новые: Admin (операционный), Archiver
   (документация, Gemini).
+## Documentation audit sync (2026-12-16)
+
+- 2026-12-16 — minor correction (`543c401`): синхронизация `meta/handoff-current.md`
+  (Repository SHA, список docs/, `ROLES-v0.3`, пометки для Runs 024 и 033).
+- 2026-12-16 — аудит документации (Archiver `ARC-MS14` + сверка с GPT-6,
+  задание Admin `ADM-MS1`):
+  - Коммит 1/3 (`b4b024f`): обновлены `README.md`, `docs/FIELD-LOG-v0.2.md`,
+    `docs/ROLES-v0.3.md` (двойной `§0`, `§15 Status`, ссылки на `§16`,
+    сноска в `§14.4`), `docs/EXTERNALS-v0.3.md` (`§0` про `§4.1`, `§8.2`
+    Admin/Archiver), `docs/FIELD-SELECTION-v0.2.md` (убрана битая ссылка
+    на `field/036` и `MS404`), `docs/ROADMAP-v0.1.md` (`STATUS: SUPERSEDED`).
+  - Коммит 2/3 (`bfeab16`): обновлены `meta/handoff-package.md` (`ROLES-v0.3`,
+    `FIELD-SELECTION-v0.2`, `EXTERNALS-v0.3`, `ADM-MS<N>`, удалён старый
+    снимок состояния), `meta/handoff-protocol.md` (синхронизация с `v0.3`
+    и `§16`, clean chats, `GPT-6`), `meta/operator-preferences.md` (нумерация
+    и роли для Admin/Archiver + clean chats), `meta/ARCHIVER-ROLE.md`
+    (`ARC-MS<N>` на шаге 3).
+  - Коммит 3/3: актуализирован `meta/handoff-current.md` (SHA `bfeab16`,
+    дата `2026-12-16`, `GPT-6`, `EXTERNALS-v0.3`, `KLEROS-CONTEXT-v0.2`,
+    `LAST COMPLETED`, `ROLE STATE`, `UNKNOWN` для `021`/`036`),
+    исправлена опечатка Run 035 в `meta/changelog.md`.
+- Проверка истории git (`git log --all` + `--diff-filter=D`): `field/021*`
+  и `field/036*` никогда не коммитились и не удалялись; зафиксированы как
+  `UNKNOWN (not in repo)` (для 036 — 5 raw in chat).
