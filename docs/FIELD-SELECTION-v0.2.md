@@ -47,7 +47,7 @@ Initial candidates from Run 001:
 4. Kleros / crypto arbitration
 
 Additional candidates added in later runs
-(see field/036, field/037, MS404):
+(sources documented in Run 036 [raw in chat], field/037):
 - government procurement (non-Ukraine)
 - patent disputes
 - bankruptcy / insolvency

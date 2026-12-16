@@ -1,5 +1,7 @@
 # ENVOY — ROADMAP v0.1
 
+STATUS: SUPERSEDED (historic baseline; see ROADMAP v0.2 when issued).
+
 ## 1. Purpose
 
 This roadmap defines the initial sequence for launching Envoy.

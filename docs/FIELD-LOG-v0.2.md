@@ -35,14 +35,16 @@ independently of chat memory.
 
 Every completed field run MUST produce:
 
-1. A run record.
+1. A run record (Admin).
 2. Preserved raw External outputs (or an explicit
    UNKNOWN / archived-external marker).
-3. A separate Lead synthesis.
+3. A separate Lead synthesis (Admin).
 4. Explicit decision, if any.
-5. Explicit next observation.
-6. Git commit.
-7. Git push to origin/main.
+5. Explicit next observation (Admin).
+6. Git commit (Archiver).
+7. Git push to origin/main (Archiver).
+
+Operational split: Admin produces content; Archiver handles placement, changelog, handoff-current, commit and push. See docs/ROLES-v0.3.md §16.
 
 The next field run MUST NOT begin while the previous
 completed run remains undocumented or unpushed.
@@ -52,8 +54,8 @@ completed run remains undocumented or unpushed.
 The following layers MUST remain distinguishable:
 
 - raw-external — captured at the run moment.
-- archived-external — re-supplied by the External node
-  from its persistent chat at a stated date.
+- archived-external — historical layer (Runs 001–002):
+  re-supplied by the External node from its persistent chat at a stated date.
 - RUN RECORD
 - LEAD SYNTHESIS
 - DECISION
@@ -65,6 +67,8 @@ Errors, contamination, contradictions and deviations
 are preserved and classified in the Lead synthesis.
 
 ## 3.1 Recovering lost raw output
+
+Note (clean-chat mode, EXTERNALS-v0.3): applies to historical persistent-chat runs (001–002) only; clean-chat runs have no cross-session recovery path.
 
 If a run's raw output was not captured at the run moment:
 
@@ -115,11 +119,9 @@ Field runs use sequential identifiers:
 
 A run may contain multiple External responses.
 
-External message numbering (MS<number>) is local to
-each persistent chat. When aggregated by the Lead,
-node prefix is required (e.g. GROK-MS5, KIMI-MS6).
+In clean-chat mode (EXTERNALS-v0.3), each run starts at MS1 and is identified by Run + model + MS (e.g. Run 034 Grok MS1, Run 036 GPT-6 MS1). In historical persistent-chat runs (001–004), MS<number> was local to each persistent chat and aggregated with node prefix (e.g. GROK-MS5, KIMI-MS6).
 See meta/operator-preferences.md and
-docs/EXTERNALS-v0.2.md §8.
+docs/EXTERNALS-v0.3.md §8.
 
 ## 7. Git Rule
 
@@ -133,6 +135,8 @@ After every completed run:
 6. Push to origin/main.
 7. Verify local HEAD, remote HEAD and clean
    working tree.
+
+Admin produces content (steps 1–4); Archiver executes placement, changelog/handoff-current updates, integrity checks, commit and push (steps 5–7). See docs/ROLES-v0.3.md §16.
 
 Git is the persistent external memory of Envoy.
 

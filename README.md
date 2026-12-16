@@ -24,6 +24,9 @@ The initial task is reconnaissance.
 Current working documents:
 
 - docs/DDA-v0.1.md
-- docs/FIELD-SELECTION-v0.1.md
+- docs/FIELD-SELECTION-v0.2.md
+- docs/ROLES-v0.3.md
+- docs/EXTERNALS-v0.3.md
+- docs/FIELD-LOG-v0.2.md
 
-Roles, External configuration, and the detailed roadmap remain provisional until the initial field-selection procedure is tested.
+Roles are CONFIRMED (except §16 operational split, PROVISIONAL). External configuration remains provisional.

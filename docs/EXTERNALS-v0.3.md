@@ -15,7 +15,7 @@ Status: PROVISIONAL.
   (каждый начинается с MS1). Идентификация прогона —
   по Run-номеру, не по MS.
 - §4.1 (persistent как исторический носитель)
-  переформулирован: persistent больше не используется.
+  удалён; persistent-режим заменён §3 (clean chats) и §11.
 
 Не изменилось:
 - Роль External (§5).
@@ -113,9 +113,7 @@ Only the model identity is required.
 
 ### 8.2 Lead numbering
 
-The Lead uses MS<number> in its own working chat
-(persistent). Lead MS is continuous across the
-session.
+Admin uses ADM-MS<N>; Archiver uses ARC-MS<N>. Both local. See docs/ROLES-v0.3.md §16.4.
 
 ## 9. Provenance
 

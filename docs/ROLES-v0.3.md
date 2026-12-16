@@ -11,7 +11,7 @@ Status: CONFIRMED + PROVISIONAL §16.
   на два рабочих чата.
 - Остальное сохранено (v0.2 без изменений).
 
-## 0. Что изменилось относительно v0.1
+## 0.1 Что изменилось относительно v0.1
 
 - Статус PROVISIONAL снят. Роли прошли первый
   field cycle (Runs 001-017).
@@ -88,6 +88,8 @@ LEAD RECOMMENDATION
 
 The Lead does not have unilateral authority to
 redefine the project.
+
+Note (since 2026-12-15): Lead is operationally split into Admin and Archiver. See §16.
 
 ## 4. External
 
@@ -189,7 +191,7 @@ ARCHITECT REVIEW
 NEXT ACTION
 
 This is a working flow, not a claim that every
-Envoy operation must use every role.
+Envoy operation must use every role. For Admin/Archiver split inside Lead, see §16.
 
 ## 9. Conflict
 
@@ -278,7 +280,7 @@ LLM-sessions. The transfer protocol is defined in
 meta/handoff-protocol.md.
 
 The handoff itself does not change the role
-definitions in this document.
+definitions in this document. For Admin/Archiver handoff lists (meta/handoff-package.md, meta/ARCHIVER-ROLE.md), see §16.5.
 
 ## 14. First-cycle observations (Runs 001-017)
 
@@ -341,7 +343,7 @@ to recover archived responses for Runs 001-002
 after the original raw outputs were lost.
 
 This property is documented in EXTERNALS-v0.2 §4.1
-and was used in practice.
+and was used in practice. (Note: EXTERNALS-v0.2 §4.1 is superseded by EXTERNALS-v0.3, clean chats.)
 
 ### 14.5 No interaction phase
 
@@ -352,7 +354,7 @@ This is recorded as an untested mechanism.
 
 ## 15. Status
 
-STATUS: CONFIRMED.
+STATUS: CONFIRMED (§§1–15); §16 — PROVISIONAL.
 
 The role structure completed one full field cycle
 (Runs 001-017) without role substitution incidents.
