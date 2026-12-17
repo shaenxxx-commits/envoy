@@ -1,6 +1,6 @@
 # HANDOFF CURRENT — ENVOY
 
-**Дата:** 2026-12-16
+**Дата:** 2026-12-17
 **Статус:** актуальный
 **Основание:** handoff-protocol LAB (адаптируется)
 
@@ -22,7 +22,7 @@
 
 ## CURRENT STATE
 
-    HEAD: 329b133 (main = origin/main) — этот документ
+    HEAD: b0826e7 (main = origin/main) — этот документ
       обновлён ПЕРЕД коммитом, поэтому фактический HEAD
       будет на 1 коммит впереди. См. handoff-package §Шаг 2.
     ACTIVE PHASE: field-selection
@@ -78,7 +78,7 @@
 
 ## Repository
 
-- Envoy: 329b133 (main = origin/main)
+- Envoy: b0826e7 (main = origin/main)
 - LAB (external source, метод координации):
   3abc90b (main-working)
 
@@ -127,7 +127,7 @@
 
 ## Documentation
 
-- docs/: DDA-v0.1, FIELD-SELECTION-v0.1 (superseded),
+- docs/: DDA-v0.1 (superseded), DDA-v0.2, FIELD-SELECTION-v0.1 (superseded),
   FIELD-SELECTION-v0.2,
   ROLES-v0.1 (superseded), ROLES-v0.2 (superseded),
   ROLES-v0.3, ROADMAP-v0.1 (superseded), ROADMAP-v0.2,
@@ -160,7 +160,7 @@
 
 ## Где смотреть
 
-- docs/DDA-v0.1.md — метод
+- docs/DDA-v0.2.md — метод
 - docs/FIELD-LOG-v0.3.md — правила ведения Run
 - docs/ROADMAP-v0.2.md — рабочий roadmap
 - docs/ROLES-v0.3.md — роли
