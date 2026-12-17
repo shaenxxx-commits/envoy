@@ -22,7 +22,7 @@
 
 ## CURRENT STATE
 
-    HEAD: 512e1f6 (main = origin/main) — этот документ
+    HEAD: 0c77298 (main = origin/main) — этот документ
       обновлён ПЕРЕД коммитом, поэтому фактический HEAD
       будет на 1 коммит впереди. См. handoff-package §Шаг 2.
     ACTIVE PHASE: field-selection
@@ -78,7 +78,7 @@
 
 ## Repository
 
-- Envoy: 512e1f6 (main = origin/main)
+- Envoy: 0c77298 (main = origin/main)
 - LAB (external source, метод координации):
   3abc90b (main-working)
 
@@ -133,7 +133,8 @@
   ROLES-v0.3, ROADMAP-v0.1 (superseded), ROADMAP-v0.2,
   EXTERNAL-BOOTSTRAP-v0.1 (superseded),
   EXTERNAL-BOOTSTRAP-v0.2 (superseded),
-  EXTERNAL-BOOTSTRAP-v0.3,
+  EXTERNAL-BOOTSTRAP-v0.3 (superseded),
+  EXTERNAL-BOOTSTRAP-v0.4,
   EXTERNALS-v0.1 (superseded), EXTERNALS-v0.2 (superseded),
   EXTERNALS-v0.3 (superseded),
   EXTERNALS-v0.4,
@@ -166,7 +167,7 @@
 - docs/ROADMAP-v0.2.md — рабочий roadmap
 - docs/ROLES-v0.3.md — роли
 - docs/EXTERNALS-v0.4.md — конфигурация внешних
-- docs/EXTERNAL-BOOTSTRAP-v0.3.md — шаблон промпта External
+- docs/EXTERNAL-BOOTSTRAP-v0.4.md — шаблон промпта External
 - docs/FIELD-SELECTION-v0.2.md — фильтр выбора поля
 - meta/ARCHIVER-ROLE.md — роль и процедура Archiver
 - meta/handoff-package.md — краткая инструкция для чистого чата
