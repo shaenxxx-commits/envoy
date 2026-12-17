@@ -23,7 +23,7 @@
 4. `docs/ROLES-v0.3.md` — роли (включая §16 Admin/Archiver split).
 5. `docs/FIELD-LOG-v0.3.md` — правила ведения Run.
 6. `docs/EXTERNALS-v0.4.md` — конфигурация внешних (clean chats, GPT-6/Grok/Namazu).
-7. `docs/EXTERNAL-BOOTSTRAP-v0.3.md` — шаблон промпта External.
+7. `docs/EXTERNAL-BOOTSTRAP-v0.4.md` — шаблон промпта External.
 8. `meta/handoff-current.md` — снимок состояния.
 9. `meta/changelog.md` — история версий (можно
    читать выборочно, начиная с последних записей).

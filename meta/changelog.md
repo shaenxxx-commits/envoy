@@ -948,3 +948,16 @@
   handoff-package (EXTERNALS-v0.4, +EXTERNAL-BOOTSTRAP-v0.3 в обязательный
   порядок), handoff-protocol §7 (то же), handoff-current (инвентарь,
   "Где смотреть", SHA).
+## docs/EXTERNAL-BOOTSTRAP-v0.4.md
+
+- v0.4 — 2026-12-17 — синхронизация с EXTERNALS-v0.4:
+  §3 п.1 "Role and identification requirement" -> "Identification requirement"
+  (роль внешнему не назначается); добавлен §3.1 (нейтральность промпта);
+  добавлено напоминание составителю о REQUEST.md (§9.1);
+  добавлен §6.1 (явное указание неполученного, §12);
+  версии EXTERNALS в §0 обновлены до v0.4.
+  §§1-2, 4-9 сохранены дословно. Заменяет v0.3.
+  Основание: шаблон v0.3 рассинхронизирован с EXTERNALS-v0.4 и при этом
+  внесён в обязательное чтение (коммит 512e1f6). Решение Architect 2026-12-17.
+- Синхронизированы ссылки на BOOTSTRAP: README, handoff-package,
+  handoff-protocol §7, handoff-current (инвентарь + "Где смотреть").
