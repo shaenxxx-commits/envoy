@@ -96,3 +96,8 @@ Four independent passes completed at T0 (`2026-12-16`):
 - **GPT-6 (`MS1`, OpenAI, clean chat):** `external-gpt-6-ms1.md`
 
 See `SYNTHESIS.md` for comparative synthesis, T1 polling protocol, and ground-truth/error taxonomies (`G0–G15`, `E1–E12`).
+
+---
+PROMPT RECORD: UNKNOWN — PROMPT NOT PRESERVED.
+See meta/REVISION-NOTICES.md RN-001 (2026-12-17).
+Original T0 content above is unchanged.

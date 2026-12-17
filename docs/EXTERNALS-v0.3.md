@@ -3,6 +3,7 @@
 Версия: v0.3. Дата: 2026-12-13.
 Заменяет: EXTERNALS-v0.2.md.
 Status: PROVISIONAL.
+SUPERSEDED BY: EXTERNALS-v0.4.md (2026-12-17)
 
 ## 0. Что изменилось относительно v0.2
 

@@ -209,7 +209,8 @@ CURRENT STATE (§6). Отдельное дублирование
 
 - docs/DDA-v0.2.md
 - docs/ROLES-v0.3.md
-- docs/EXTERNALS-v0.3.md
+- docs/EXTERNALS-v0.4.md
+- docs/EXTERNAL-BOOTSTRAP-v0.3.md
 - docs/FIELD-LOG-v0.3.md
 - docs/FIELD-SELECTION-v0.2.md
 - meta/handoff-protocol.md (этот файл)
@@ -220,7 +221,7 @@ CURRENT STATE (§6). Отдельное дублирование
   (RUN.md + SYNTHESIS.md), если есть
 
 Остальные документы (ROADMAP, FIELD-SELECTION,
-EXTERNAL-BOOTSTRAP, field/ более старые) —
+field/ более старые) —
 по требованию текущей задачи.
 
 Для значимых для задачи файлов — предоставить
@@ -307,7 +308,7 @@ EXTERNAL-BOOTSTRAP, field/ более старые) —
 - для внешних в clean-chat режиме идентификация —
   Run + модель + MS (например: Run 034 Grok MS1,
   Run 036 GPT-6 MS1; исторические persistent —
-  GROK-MS5, KIMI-MS6). См. docs/EXTERNALS-v0.3.md §8.1;
+  GROK-MS5, KIMI-MS6). См. docs/EXTERNALS-v0.4.md §8.1;
 - если текущий номер неизвестен — не выводить
   его из памяти, помечать [НЕИЗВЕСТНО]
   до уточнения Архитектором.

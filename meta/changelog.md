@@ -929,3 +929,22 @@
   Флаг Admin (не исправлено): field/028 RUN.md:14 и field/035 RUN.md:15
   ссылаются на "DDA §9: stopping is a valid result" — формулировка
   принадлежит ROADMAP, не DDA. Требуется revision notice, решение Architect.
+## docs/EXTERNALS-v0.4.md
+
+- v0.4 — 2026-12-17 — добавлен §6.1 (нейтральность промпта: запрет
+  ролевых и позиционных установок, запрет выводов Lead в разделе данных)
+  и §9.1 (REQUEST.md как обязательный артефакт Run, сохраняется до
+  архивации ответов, реконструкция запрещена). §§1-5, 7-8, 10-14
+  сохранены. Заменяет v0.3.
+  Основание: аудит ARC-MS33 §E — промпты отсутствуют во всех clean-chat
+  Runs (034, 037-040); зафиксированное отклонение предшественника
+  (ролевая установка в промпте внешнего).
+  Решение Architect 2026-12-17.
+- meta/REVISION-NOTICES.md — создан, RN-001: отсутствие промптов
+  внешних в clean-chat Runs, статус OPEN, прошлые Runs не переписаны.
+- field/040-uk-procurement-t0/RUN.md — добавлен маркер
+  PROMPT RECORD: UNKNOWN в конец файла, тело T0 не изменено.
+- Списки чтения синхронизированы: README (+EXTERNAL-BOOTSTRAP-v0.3),
+  handoff-package (EXTERNALS-v0.4, +EXTERNAL-BOOTSTRAP-v0.3 в обязательный
+  порядок), handoff-protocol §7 (то же), handoff-current (инвентарь,
+  "Где смотреть", SHA).
