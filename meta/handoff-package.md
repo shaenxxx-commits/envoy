@@ -19,7 +19,7 @@
 1. `meta/handoff-protocol.md` — как передаётся роль.
 2. `meta/operator-preferences.md` — как работать
    с Архитектором.
-3. `docs/DDA-v0.1.md` — метод (first field, then model).
+3. `docs/DDA-v0.2.md` — метод (first field, then model).
 4. `docs/ROLES-v0.3.md` — роли (включая §16 Admin/Archiver split).
 5. `docs/FIELD-LOG-v0.3.md` — правила ведения Run.
 6. `docs/EXTERNALS-v0.3.md` — конфигурация внешних (clean chats, GPT-6/Grok/Namazu).

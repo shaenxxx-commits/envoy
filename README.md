@@ -23,7 +23,7 @@ The initial task is reconnaissance.
 
 Current working documents:
 
-- docs/DDA-v0.1.md
+- docs/DDA-v0.2.md
 - docs/FIELD-SELECTION-v0.2.md
 - docs/ROLES-v0.3.md
 - docs/EXTERNALS-v0.3.md

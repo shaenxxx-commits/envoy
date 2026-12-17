@@ -207,7 +207,7 @@ CURRENT STATE (§6). Отдельное дублирование
 
 Обязательный минимум чтения для нового ведущего:
 
-- docs/DDA-v0.1.md
+- docs/DDA-v0.2.md
 - docs/ROLES-v0.3.md
 - docs/EXTERNALS-v0.3.md
 - docs/FIELD-LOG-v0.3.md

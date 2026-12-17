@@ -1,5 +1,7 @@
 # ENVOY — DDA v0.1
 
+SUPERSEDED BY: DDA-v0.2.md (2026-12-17)
+
 ## 1. Purpose
 
 DDA is the working environment of Envoy for quiet field reconnaissance.
