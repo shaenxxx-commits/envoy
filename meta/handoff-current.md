@@ -22,9 +22,12 @@
 
 ## CURRENT STATE
 
-    HEAD: 0f70f20 (main = origin/main) — этот документ
-      обновлён ПЕРЕД коммитом, поэтому фактический HEAD
-      будет на 1 коммит впереди. См. handoff-package §Шаг 2.
+    HEAD: 9a0ad35 (main = origin/main)
+      Порядок: сначала коммит содержательных изменений, затем отдельный
+      коммит обновления этого файла с указанием SHA первого. Значение
+      HEAD здесь всегда соответствует реально существующему коммиту.
+      Расхождение с текущим HEAD допустимо и означает, что после записи
+      были новые коммиты — сверять по handoff-package §Шаг 2.
     ACTIVE PHASE: field-selection
     STATUS: open (Run 029 & Run 040 IN PROGRESS)
     LAST COMPLETED: Run 041 (repository & onboarding audit); last closed field cycle: Run 028 (Kleros CLOSED, monitoring scheduled)
@@ -76,12 +79,19 @@
         делать demand assessment (buyer/niche не
         проверены ни одним фильтром).
       - Kleros revisit: 2027-02 / 2027-05.
-      - Run 041 SYNTHESIS §8: 10 пунктов правок онбординга и документации, решения Architect.
-    LAST RESPONSE NUMBER: MS453 (pre-split Lead chat closed)
+      - Run 041 SYNTHESIS §8: пункты 1-6 (группа А) исполнены 2026-12-18.
+        Открыты пункты 7-10 (группа Б): статус Run 029 и одновременные
+        IN PROGRESS; пороги ресурсной цели DDA §4/§9; обоснование Run 040
+        против ресурсной цели и судьба T1; RN-002 по ссылке DDA §9
+        в Runs 028/035. Admin готовит предложения, решение Architect.
+    LAST RESPONSE NUMBER: MS453 — pre-split Lead chat, CLOSED.
+      Историческая запись, НЕ точка старта. Каждый новый чат начинает
+      собственный счётчик с 1: Admin — ADM-MS1, Archiver — ARC-MS1
+      (ROLES-v0.3 §16.4). Продолжать с MS454 запрещено.
 
 ## Repository
 
-- Envoy: 0f70f20 (main = origin/main)
+- Envoy: 9a0ad35 (main = origin/main)
 - LAB (external source, метод координации):
   3abc90b (main-working)
 
