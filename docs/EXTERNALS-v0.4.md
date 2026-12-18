@@ -204,10 +204,15 @@ Rules:
   from memory is forbidden (FIELD-LOG §3.1).
 - Admin produces REQUEST.md content; Archiver places
   it in the repo (ROLES-v0.3 §16).
-- A Run with External responses but no REQUEST.md is
-  incomplete. FIELD-LOG §2 applies: the next Run
-  must not begin until it is resolved or explicitly
-  marked UNKNOWN.
+- A Run with External responses but no REQUEST.md has an
+  incomplete provenance record. This does NOT block the next Run
+  if the gap is explicitly marked in the Run record as
+  UNKNOWN — PROMPT NOT PRESERVED, with a reference to a revision
+  notice. Marking is the resolution available for historical Runs;
+  reconstruction is forbidden (FIELD-LOG §3.1).
+  For NEW Runs the requirement is strict: REQUEST.md must exist
+  before responses are archived. An unmarked absence blocks the
+  next Run per FIELD-LOG §2.
 
 Reason this is a hard requirement: without the input,
 an External response cannot be interpreted. Differences
