@@ -22,7 +22,7 @@
 
 ## CURRENT STATE
 
-    HEAD: 9a0ad35 (main = origin/main)
+    HEAD: 21c0f86 (main = origin/main)
       Порядок: сначала коммит содержательных изменений, затем отдельный
       коммит обновления этого файла с указанием SHA первого. Значение
       HEAD здесь всегда соответствует реально существующему коммиту.
@@ -30,7 +30,7 @@
       были новые коммиты — сверять по handoff-package §Шаг 2.
     ACTIVE PHASE: field-selection
     STATUS: open (Run 029 & Run 040 IN PROGRESS)
-    LAST COMPLETED: Run 041 (repository & onboarding audit); last closed field cycle: Run 028 (Kleros CLOSED, monitoring scheduled)
+    LAST COMPLETED: Run 042 (unmonetized source scan, negative result); last closed field cycle: Run 028 (Kleros CLOSED, monitoring scheduled)
     IN PROGRESS: Run 029 (field selection; C1 complete,
       C2 partial; synthesis pending)
     IN PROGRESS: Run 040 (UK FTS prospective T0->T1; T0 locked
@@ -47,6 +47,7 @@
     CLOSED: Run 038 (consequence assessment — all fields pass with scoping)
     CLOSED: Run 039 (investigation workability — procurement HIGH, others MEDIUM)
     CLOSED: Run 041 (repository & onboarding audit — 3/3 BLOCKED, objective per DDA-v0.2 §4)
+    CLOSED: Run 042 (unmonetized source scan — negative, source-level axis closed)
     WORKING HYPOTHESES:
       - On-chain sensor V2 рабочий из nova (Runs 005-020).
       - 300 disputes через DisputeResolver.
@@ -73,6 +74,8 @@
       - docs/ROLES-v0.3.md §16 — STATUS: PROVISIONAL.
       - field/021* и field/036* не коммитились в git history (UNKNOWN: 021 не в репо; 036 — 5 raw in chat).
       - Run 041: полные raw внешних не в репо (выдержки в EXTRACTS.md); при утрате чатов невосстановимы.
+      - Run 042: полные raw внешних не в репо (выдержки в EXTRACTS.md); при утрате чатов невосстановимы.
+      - Ось поиска незанятых источников закрыта; третья ось не сформулирована.
     PENDING DECISION:
       - Run 039: решение Architect — идти в госзакупки
         (единственное поле с Workability HIGH) ИЛИ
@@ -84,6 +87,9 @@
         IN PROGRESS; пороги ресурсной цели DDA §4/§9; обоснование Run 040
         против ресурсной цели и судьба T1; RN-002 по ссылке DDA §9
         в Runs 028/035. Admin готовит предложения, решение Architect.
+      - Run 042 SYNTHESIS §7: обе испробованные оси поиска закрыты
+        (незанятый источник, отсутствующий тип продукта). Требуется решение
+        Architect о направлении дальнейшего поиска.
     LAST RESPONSE NUMBER: MS453 — pre-split Lead chat, CLOSED.
       Историческая запись, НЕ точка старта. Каждый новый чат начинает
       собственный счётчик с 1: Admin — ADM-MS1, Archiver — ARC-MS1
@@ -91,7 +97,7 @@
 
 ## Repository
 
-- Envoy: 9a0ad35 (main = origin/main)
+- Envoy: 21c0f86 (main = origin/main)
 - LAB (external source, метод координации):
   3abc90b (main-working)
 
@@ -138,6 +144,7 @@
 - 039 — Investigation workability — CLOSED — RUN + SYNTHESIS — procurement HIGH, first discrimination
 - 040 — UK FTS prospective T0->T1 — OPEN (T0 locked 2026-12-16) — RUN + SYNTHESIS + t0-snapshot.json + 3 External (Grok 4.5, Namazu, GPT-6) — T1 scheduled 2027-01-30
 - 041 — Repository & onboarding audit — CLOSED — REQUEST + RUN + EXTRACTS + SYNTHESIS + 3 External (raw not committed, Architect decision 2026-12-18)
+- 042 — Unmonetized source scan — CLOSED (negative) — REQUEST + RUN + EXTRACTS + SYNTHESIS + 3 External (raw not committed, Architect decision)
 
 ## Documentation
 
@@ -160,7 +167,7 @@
 - meta/: handoff-current.md, handoff-package.md,
   operator-preferences.md, handoff-protocol.md,
   changelog.md, ARCHIVER-ROLE.md, REVISION-NOTICES.md
-- field/: Runs 001..041 (см. Run history; последний — 041-repo-onboarding-audit/)
+- field/: Runs 001..042 (см. Run history; последний — 042-unmonetized-source-scan/)
 
 ## Роли
 
