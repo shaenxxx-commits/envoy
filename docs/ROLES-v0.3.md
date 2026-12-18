@@ -343,7 +343,7 @@ to recover archived responses for Runs 001-002
 after the original raw outputs were lost.
 
 This property is documented in EXTERNALS-v0.2 §4.1
-and was used in practice. (Note: EXTERNALS-v0.2 §4.1 is superseded by EXTERNALS-v0.3, clean chats.)
+and was used in practice. (Note: EXTERNALS-v0.2 §4.1 is superseded by EXTERNALS-v0.4, clean chats.)
 
 ### 14.5 No interaction phase
 

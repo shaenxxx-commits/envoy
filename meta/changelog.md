@@ -961,3 +961,8 @@
   внесён в обязательное чтение (коммит 512e1f6). Решение Architect 2026-12-17.
 - Синхронизированы ссылки на BOOTSTRAP: README, handoff-package,
   handoff-protocol §7, handoff-current (инвентарь + "Где смотреть").
+## minor corrections (2026-12-17)
+
+- docs/ROLES-v0.3.md §14.4: отсылка EXTERNALS-v0.3 -> EXTERNALS-v0.4
+  (действующая ссылка на актуальное правило). Основание: grep ARC-MS40,
+  решение Admin ADM-MS35, повтор ADM-MS42 после проверки терминалом.
